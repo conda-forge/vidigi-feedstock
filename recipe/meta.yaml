@@ -1,6 +1,6 @@
 {% set python_min = "3.10" %}
 {% set name = "vidigi" %}
-{% set version = "2.0.0" %}
+{% set version = "2.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/vidigi-{{ version }}.tar.gz
-  sha256: 8ae6fb3c16bf728592f9611378665374de99501441679e779ab2871c0cbee86c
+  sha256: d595e279c40ce8c1dd988767e36704d98d971efd9e066ac14fcc33c8a8b75637
 
 build:
   noarch: python
